@@ -22,7 +22,7 @@ that record, subject to the intended audience.
 Use the case assignee for whole-matter responsibility. Create a work task for
 a concrete delegated result, and an approval task when a named person or agent
 must judge a specific record. Do not create tasks just because a playbook has
-steps or because work happens in parallel.
+checkpoints or because work happens in parallel.
 
 An approval task names the reviewer whose judgment is needed. Do not treat a
 collaborator's ability to edit case work as that reviewer's approval.
