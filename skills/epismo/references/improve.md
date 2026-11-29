@@ -12,8 +12,8 @@ for the proposed change.
 - Keep one-off exceptions out of reusable guidance unless they reveal a general rule.
 
 Explain the problem, proposed change, and expected benefit against the version
-that produced the observation. Target a step only when the change is specific
-to that step.
+that produced the observation. Target a checkpoint only when the change is specific
+to that checkpoint.
 
 A suggestion follows its current parent playbook's access. Its author is
 provenance, not a separate owner, and its immutable base version is evidence

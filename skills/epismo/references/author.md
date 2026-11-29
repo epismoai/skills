@@ -8,15 +8,15 @@ Search existing playbooks before creating one. Improve a fitting playbook when t
 
 ## Write the definition
 
-Write steps as judgment-sized guidance rather than tiny commands or a rigid
+Write checkpoints as judgment-sized guidance rather than tiny commands or a rigid
 execution graph. Keep run-specific facts in cases and large background
 material in referenced documents.
 
-## Keep step identity stable
+## Keep checkpoint identity stable
 
-Preserve an existing step's ID when changing its wording or order so evidence
-and suggestions tied to that step still point to the same concept. Treat a
-genuinely new step as a new identity.
+Preserve an existing checkpoint's ID when changing its wording or order so evidence
+and suggestions tied to that checkpoint still point to the same concept. Treat a
+genuinely new checkpoint as a new identity.
 
 ## Reference resources as hints
 

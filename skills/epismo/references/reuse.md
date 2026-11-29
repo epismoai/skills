@@ -14,7 +14,7 @@ Check:
 
 - whether the outcome matches the request;
 - whether the input satisfies the version's JSON Schema;
-- whether step assumptions fit the current context;
+- whether checkpoint assumptions fit the current context;
 - whether hinted resources are available, trusted, and authorized;
 - whether expected outputs are sufficient to judge success;
 - whether a pinned older version is intentional.

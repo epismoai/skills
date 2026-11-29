@@ -22,7 +22,7 @@ audited. Otherwise:
 | Visibility, collaborators, aliases, or a share link        | Access mechanism       | [Share](./references/share.md)           |
 
 Do not create a case merely to read a playbook, and do not turn every playbook
-step into a task.
+checkpoint into a task.
 
 ## Preserve useful collaboration state
 

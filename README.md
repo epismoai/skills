@@ -7,7 +7,7 @@ One portable skill that teaches AI agents how to coordinate cases and discover r
 Epismo keeps two layers separate:
 
 - **Case** — one real matter worth sharing or resuming. Tasks and records exist only when coordination needs them.
-- **Playbook** — reusable, versioned guidance. Its steps describe a recommended way of working.
+- **Playbook** — reusable, versioned guidance. Its checkpoints describe how work should be done and how it is reviewed.
 
 The agent runtime still owns planning, tool selection, credentials, retries, and local intermediate state. Epismo stores only durable guidance and shared work state.
 
