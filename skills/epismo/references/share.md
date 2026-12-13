@@ -12,12 +12,12 @@ grant access for the current membership and `personal:EMAIL` or
 `personal:USER_UUID` for personal guest access. A workspace membership grant
 expires when that membership ends.
 
-Use `--owner team:<name-or-id>` to create a Case or Playbook owned by a Team,
-or `--owner me` for your current workspace membership. Creation and copying
-require an explicit owner in a workspace, including a saved default workspace.
-Outside a workspace, omitting the owner selects your personal account. Use
-`case transfer` or `playbook transfer` with `--owner` to change ownership within
-the same workspace while preserving additional shares. The previous owner loses
+Use `--space team:<name-or-id>` to create a Case or Playbook in a Team Space,
+or `--space me` for your current workspace membership. Creation and copying
+require an explicit space in a workspace, including a saved default workspace.
+Outside a workspace, omitting the space selects your personal account. Use
+`case transfer` or `playbook transfer` with `--space` to move within
+the same workspace while preserving additional shares. The previous space loses
 its inherited editor grant. Moving a Case clears its derived reviews. Preserve
 durable conclusions in Case records.
 
